@@ -6,7 +6,7 @@ title: Política de Privacidade – Poker Calculator Multitable
 
 *Última atualização: 19 de dezembro de 2026*
 
-Esta política explica quais informações o aplicativo **Poker Calculator Multitable** (pacote `br.com.feralfeld.pokercalculator`, "o app") trata, para que serve cada uma e quais são as suas opções. O app é publicado por **Fernando Alfeld (Feralfeld)**, Brasil.
+Esta política explica quais informações o aplicativo **Poker Calculator Multitable** (pacote `br.com.feralfeld.pokercalculator`, "o app") trata, para que serve cada uma e quais são as suas opções. O app é publicado por **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94), que é a controladora dos dados tratados pelo app.
 
 Veja também os [Termos de Uso](termos-de-uso.html).
 
@@ -78,7 +78,11 @@ Podemos atualizar esta política, por exemplo ao incluir novos recursos. A data 
 
 ## 12. Contato
 
-Dúvidas sobre privacidade: **fernandoalfeld@gmail.com** ou abra uma conversa em <https://github.com/Feralfeld/poker-calculator-privacy/issues>.
+Dúvidas sobre privacidade:
+
+FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA — CNPJ 62.415.251/0001-94  
+R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150  
+**contato@feralfeld.com**
 
 ---
 
@@ -86,7 +90,7 @@ Dúvidas sobre privacidade: **fernandoalfeld@gmail.com** ou abra uma conversa em
 
 *Last updated: December 19, 2026*
 
-**Poker Calculator Multitable** ("the app", package `br.com.feralfeld.pokercalculator`) is published by **Fernando Alfeld (Feralfeld)**, Brazil.
+**Poker Calculator Multitable** ("the app", package `br.com.feralfeld.pokercalculator`) is published by **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94, Brazil), the data controller.
 
 **Summary.** The app is a poker equity calculator. It has **no accounts or sign-in**. Your tables, players, ranges and settings are stored **only on your device** and are not sent to any server of ours. The app is **not a gambling app** and involves no betting or cash prizes. An **optional subscription** removes ads (see below).
 
@@ -106,4 +110,4 @@ Dúvidas sobre privacidade: **fernandoalfeld@gmail.com** ou abra uma conversa em
 
 **Changes.** We may update this policy; the date above shows the latest revision.
 
-**Contact.** fernandoalfeld@gmail.com or <https://github.com/Feralfeld/poker-calculator-privacy/issues>.
+**Contact.** FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA, R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150, Brazil — contato@feralfeld.com
