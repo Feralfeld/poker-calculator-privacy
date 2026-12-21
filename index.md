@@ -4,7 +4,7 @@ title: Política de Privacidade – Poker Calculator Multitable
 
 # Política de Privacidade — Poker Calculator Multitable
 
-*Última atualização: 19 de dezembro de 2026*
+*Última atualização: 20 de dezembro de 2026*
 
 Esta política explica quais informações o aplicativo **Poker Calculator Multitable** (pacote `br.com.feralfeld.pokercalculator`, "o app") trata, para que serve cada uma e quais são as suas opções. O app é publicado por **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94), que é a controladora dos dados tratados pelo app.
 
@@ -58,7 +58,7 @@ O app não coleta nome, e-mail, telefone, contatos, localização precisa, dados
 
 ## 7. Compartilhamento
 
-Não compartilhamos dados com terceiros, exceto o que o AdMob trata nas versões com anúncios (seção 4) e o que o Google Play trata ao processar a assinatura (seção 5).
+Não compartilhamos dados com terceiros, exceto o que o AdMob trata nas versões com anúncios (seção 4) e o que o Google Play trata ao processar a assinatura (seção 5). Os servidores do Google podem ficar fora do Brasil (inclusive nos Estados Unidos); a transferência é feita com as salvaguardas que o Google oferece.
 
 ## 8. Crianças
 
@@ -66,7 +66,7 @@ O app é destinado a **maiores de 18 anos** e não é direcionado a crianças. S
 
 ## 9. Seus direitos (LGPD e outras leis)
 
-Como o app não mantém uma conta nem enviamos seus dados a servidores nossos, não temos dados pessoais seus para acessar, corrigir ou excluir. Você apaga tudo desinstalando o app ou limpando os dados dele. Para dados tratados pelo AdMob, use as opções da seção 4 ou os canais da Google.
+Como o app não mantém uma conta nem enviamos seus dados a servidores nossos, não temos dados pessoais seus para acessar, corrigir ou excluir. Você apaga tudo desinstalando o app ou limpando os dados dele. Para dados tratados pelo AdMob, use as opções da seção 4 ou os canais da Google. Se mesmo assim quiser exercer algum direito previsto na LGPD (confirmação de tratamento, acesso, correção, eliminação, informação sobre compartilhamento, revogação de consentimento), escreva para o contato da seção 12.
 
 ## 10. Segurança
 
@@ -82,13 +82,14 @@ Dúvidas sobre privacidade:
 
 FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA — CNPJ 62.415.251/0001-94  
 R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150  
-**contato@feralfeld.com**
+**contato.pokercalculator@feralfeld.com**  
+Encarregado de dados (DPO): Fernando Alfeld — contato.pokercalculator@feralfeld.com
 
 ---
 
 # Privacy Policy — Poker Calculator Multitable (English)
 
-*Last updated: December 19, 2026*
+*Last updated: December 20, 2026*
 
 **Poker Calculator Multitable** ("the app", package `br.com.feralfeld.pokercalculator`) is published by **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94, Brazil), the data controller.
 
@@ -108,6 +109,8 @@ R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150
 
 **Your rights.** Because we hold no personal data about you, there is nothing to access, correct or delete on our side; uninstall the app or clear its data to erase everything. For data handled by AdMob, use the options above or Google's channels.
 
+**International transfers.** Google's servers may be outside Brazil (including the United States), under the safeguards Google provides.
+
 **Changes.** We may update this policy; the date above shows the latest revision.
 
-**Contact.** FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA, R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150, Brazil — contato@feralfeld.com
+**Contact.** FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA, R. Pais Leme, 215, conj. 1713, Pinheiros, São Paulo/SP, 05424-150, Brazil — contato.pokercalculator@feralfeld.com
