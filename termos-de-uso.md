@@ -4,7 +4,7 @@ title: Termos de Uso – Poker Calculator Multitable
 
 # Termos de Uso — Poker Calculator Multitable
 
-*Última atualização: 20 de dezembro de 2026*
+*Última atualização: 21 de dezembro de 2026*
 
 Estes termos valem para o uso do aplicativo **Poker Calculator Multitable** (pacote `br.com.feralfeld.pokercalculator`, "o app"), oferecido por **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94, "nós"). Ao usar o app, você concorda com eles. Como tratamos seus dados está na [Política de Privacidade](./).
 
@@ -52,7 +52,7 @@ contato.pokercalculator@feralfeld.com
 
 # Terms of Use — Poker Calculator Multitable (English)
 
-*Last updated: December 20, 2026*
+*Last updated: December 21, 2026*
 
 These terms apply to **Poker Calculator Multitable** ("the app"), offered by **FERNANDO ALFELD DESENVOLVIMENTO DE SOFTWARE LTDA** (CNPJ 62.415.251/0001-94, Brazil). By using the app you agree to them. See the [Privacy Policy](./) for how data is handled.
 
